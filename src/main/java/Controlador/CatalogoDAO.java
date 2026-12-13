@@ -4,6 +4,7 @@
  */
 package Controlador;
 
+import Modelo.Opcion;
 import java.sql.SQLException;
 import java.util.List;
 
