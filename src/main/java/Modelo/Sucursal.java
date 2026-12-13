@@ -10,3 +10,4 @@ package Modelo;
  */
 public record Sucursal(int id, String calle, String telefono, String codigoPostal) {
 }
+
